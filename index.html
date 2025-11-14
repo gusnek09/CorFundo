@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Mudando a Cor do fundo</title>
+		<style>
+			body {
+				margin: 0px;
+				padding: 0px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: 100vw;
+				height: 100vh;
+				font-family: "Comic Sans MS";
+			}
+			#box {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				flex-direction: column;
+				box-shadow: 2px 2px 2px #000;
+				width: 45vw;
+				height: 80vh;
+				background-color: #AFAFAF;
+				border-radius: 10px;
+			}
+			h2 {
+				font-size: 30px;
+			}
+			#gambiarras {
+				display: flex;
+				width: 100%;
+				height: 50%;
+				justify-content: center;
+				align-items: center;
+				gap: 20px;
+			}
+			.fake_btns {
+				display:flex;
+				justify-content: center;
+				align-items: center;
+				width:18%;
+				height: 20%;
+				border: solid 1px #000;
+				text-decoration: none;
+				transition: 0.5s;
+				font-family: "Comic Sans MS";
+				box-shadow: 2px 2px 2px #000;
+				border-radius: 10px;
+			}
+			.fake_btns:hover {
+				transform: scale(1.1);
+				transition: 0.5s;
+			}
+			#red {
+				background-color: #f00;
+				color: #000;
+			}
+			#blue {
+				background-color: #00f;
+				color: #fff;
+			}
+			#green {
+				background-color: #0f0;
+				color: #000;
+			}
+			#purp {
+				background-color: #80f;
+				color: #fff;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box">
+			<h2>Alterar Cor do Plano de Fundo</h2>
+			<div id="gambiarras">
+				<button class="fake_btns " id="red" >Vermelho</button>
+				<button class="fake_btns " id="blue">Azul</button>
+				<button class="fake_btns " id="green">Verde</button>
+				<button class="fake_btns " id="purp">Roxo</button>
+			</div>
+		</div>
+		<script>
+			const buttons = {
+				red : document.getElementById('red'),
+				blue : document.getElementById('blue'),
+				green : document.getElementById('green'),
+				purp : document.getElementById('purp')
+			}
+			const body = document.body;
+
+			buttons.red.addEventListener('click', () => {
+			    // You can set a specific color or cycle through multiple colors
+			    body.style.backgroundColor = "#f00";
+			});
+			buttons.blue.addEventListener('click', () => {
+			    // You can set a specific color or cycle through multiple colors
+			    body.style.backgroundColor = "#00f";
+			});
+			buttons.green.addEventListener('click', () => {
+			    // You can set a specific color or cycle through multiple colors
+			    body.style.backgroundColor = "#0f0";
+			});
+			buttons.purp.addEventListener('click', () => {
+			    // You can set a specific color or cycle through multiple colors
+			    body.style.backgroundColor = "#80f";
+			});
+		</script>
+	</body>
+</html>
